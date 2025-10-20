@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>🎬 Movie Explorer</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="wrapper">
+  <button id="theme-toggle" class="theme-toggle">☀️ Light Mode</button>
+  <h1>🎬 Movie Explorer</h1>
+
+  <div class="filter-area">
+    <select id="ratingFilter">
+      <option value="all">All Ratings</option>
+      <option value="8">8+ ⭐</option>
+      <option value="7">7+ ⭐</option>
+      <option value="6">6+ ⭐</option>
+    </select>
+    <button class="clear-btn" id="randomBtn">🎲 Random Movie</button>
+  </div>
+
+  <div class="search-area">
+    <input type="text" id="movieInput" placeholder="Search a movie...">
+    <button id="searchBtn">🔍 Search</button>
+  </div>
+
+  <div id="movieContainer"></div>
+
+  <div class="favorites">
+    <h2>❤️ Favorites</h2>
+    <div id="favList"></div>
+    <button class="clear-btn" id="clearFav">🗑️ Clear Favorites</button>
+  </div>
+
+  <div class="history">
+    <h2>🕘 Search History</h2>
+    <div id="history-list"></div>
+    <button class="clear-btn" id="clearHistory">🗑️ Clear History</button>
+  </div>
+
+  <footer>Made with ❤️ by Souvik Sen</footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
